@@ -1138,5 +1138,25 @@
       "publish_time": "2026-12-06T19:15:00+05:00",
       "status": "planned"
     }
+  ],
+  "2026-12-07": [
+    {
+      "content_id": "20261207-0-131877d1",
+      "slot": 0,
+      "pillar": "naming_and_branding",
+      "format": "single_image",
+      "topic": "When a slogan is worth protecting",
+      "publish_time": "2026-12-07T06:50:00+05:00",
+      "status": "planned"
+    },
+    {
+      "content_id": "20261207-1-6908e85d",
+      "slot": 1,
+      "pillar": "search_and_clearance",
+      "format": "single_image",
+      "topic": "Clearing several names at once instead of one",
+      "publish_time": "2026-12-07T19:15:00+05:00",
+      "status": "planned"
+    }
   ]
 }
