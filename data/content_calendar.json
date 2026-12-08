@@ -1158,5 +1158,25 @@
       "publish_time": "2026-12-07T19:15:00+05:00",
       "status": "planned"
     }
+  ],
+  "2026-12-08": [
+    {
+      "content_id": "20261208-0-240b7317",
+      "slot": 0,
+      "pillar": "trust_and_service",
+      "format": "single_image",
+      "topic": "Why we explain things in plain language",
+      "publish_time": "2026-12-08T06:50:00+05:00",
+      "status": "planned"
+    },
+    {
+      "content_id": "20261208-1-e9d8e0bc",
+      "slot": 1,
+      "pillar": "naming_and_branding",
+      "format": "carousel",
+      "topic": "Whether to protect the company name or the product name",
+      "publish_time": "2026-12-08T19:15:00+05:00",
+      "status": "planned"
+    }
   ]
 }
