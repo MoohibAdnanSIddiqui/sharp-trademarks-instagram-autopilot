@@ -1218,5 +1218,25 @@
       "publish_time": "2026-12-11T19:15:00+05:00",
       "status": "planned"
     }
+  ],
+  "2026-12-12": [
+    {
+      "content_id": "20261212-0-39c00a9c",
+      "slot": 0,
+      "pillar": "trademark_education",
+      "format": "carousel",
+      "topic": "TM versus the registered symbol and when each may be used",
+      "publish_time": "2026-12-12T06:50:00+05:00",
+      "status": "planned"
+    },
+    {
+      "content_id": "20261212-1-79a19615",
+      "slot": 1,
+      "pillar": "costly_mistakes",
+      "format": "single_image",
+      "topic": "Waiting until the brand is established to file",
+      "publish_time": "2026-12-12T19:15:00+05:00",
+      "status": "planned"
+    }
   ]
 }
