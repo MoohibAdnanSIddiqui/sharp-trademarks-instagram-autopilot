@@ -1238,5 +1238,25 @@
       "publish_time": "2026-12-12T19:15:00+05:00",
       "status": "planned"
     }
+  ],
+  "2026-12-13": [
+    {
+      "content_id": "20261213-0-4168f2b1",
+      "slot": 0,
+      "pillar": "uspto_process",
+      "format": "carousel",
+      "topic": "What happens after you submit your application",
+      "publish_time": "2026-12-13T06:50:00+05:00",
+      "status": "planned"
+    },
+    {
+      "content_id": "20261213-1-17dff11c",
+      "slot": 1,
+      "pillar": "trust_and_service",
+      "format": "single_image",
+      "topic": "How we handle an Office Action",
+      "publish_time": "2026-12-13T19:15:00+05:00",
+      "status": "planned"
+    }
   ]
 }
