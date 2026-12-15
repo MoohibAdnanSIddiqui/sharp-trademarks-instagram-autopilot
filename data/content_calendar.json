@@ -1258,5 +1258,25 @@
       "publish_time": "2026-12-13T19:15:00+05:00",
       "status": "planned"
     }
+  ],
+  "2026-12-16": [
+    {
+      "content_id": "20261216-0-6b337f5c",
+      "slot": 0,
+      "pillar": "trademark_education",
+      "format": "single_image",
+      "topic": "Whether to file the word, the logo, or both",
+      "publish_time": "2026-12-16T06:50:00+05:00",
+      "status": "planned"
+    },
+    {
+      "content_id": "20261216-1-ca24fee4",
+      "slot": 1,
+      "pillar": "costly_mistakes",
+      "format": "carousel",
+      "topic": "Assuming a state business registration protects the brand",
+      "publish_time": "2026-12-16T19:15:00+05:00",
+      "status": "planned"
+    }
   ]
 }
