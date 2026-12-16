@@ -1261,20 +1261,20 @@
   ],
   "2026-12-16": [
     {
-      "content_id": "20261216-0-6b337f5c",
+      "content_id": "20261216-0-0dbc32aa",
       "slot": 0,
       "pillar": "trademark_education",
-      "format": "single_image",
-      "topic": "Whether to file the word, the logo, or both",
+      "format": "carousel",
+      "topic": "Why one trademark filing may not cover your whole business",
       "publish_time": "2026-12-16T06:50:00+05:00",
       "status": "planned"
     },
     {
-      "content_id": "20261216-1-ca24fee4",
+      "content_id": "20261216-1-e6e6fe8e",
       "slot": 1,
-      "pillar": "costly_mistakes",
-      "format": "carousel",
-      "topic": "Assuming a state business registration protects the brand",
+      "pillar": "uspto_process",
+      "format": "single_image",
+      "topic": "How to track your application yourself",
       "publish_time": "2026-12-16T19:15:00+05:00",
       "status": "planned"
     }
