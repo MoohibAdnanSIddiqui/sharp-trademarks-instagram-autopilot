@@ -1378,5 +1378,25 @@
       "publish_time": "2026-12-23T19:15:00+05:00",
       "status": "planned"
     }
+  ],
+  "2026-12-24": [
+    {
+      "content_id": "20261224-0-d787f8da",
+      "slot": 0,
+      "pillar": "naming_and_branding",
+      "format": "carousel",
+      "topic": "Using your own surname as a brand",
+      "publish_time": "2026-12-24T06:50:00+05:00",
+      "status": "planned"
+    },
+    {
+      "content_id": "20261224-1-fad3489e",
+      "slot": 1,
+      "pillar": "costly_mistakes",
+      "format": "single_image",
+      "topic": "Naming too close to an established competitor",
+      "publish_time": "2026-12-24T19:15:00+05:00",
+      "status": "planned"
+    }
   ]
 }
