@@ -1398,5 +1398,25 @@
       "publish_time": "2026-12-24T19:15:00+05:00",
       "status": "planned"
     }
+  ],
+  "2026-12-27": [
+    {
+      "content_id": "20261227-0-4a7c0352",
+      "slot": 0,
+      "pillar": "uspto_process",
+      "format": "single_image",
+      "topic": "The most common grounds for refusal",
+      "publish_time": "2026-12-27T06:50:00+05:00",
+      "status": "planned"
+    },
+    {
+      "content_id": "20261227-1-e47b71ff",
+      "slot": 1,
+      "pillar": "trust_and_service",
+      "format": "single_image",
+      "topic": "How the Sharp Trademarks filing process works",
+      "publish_time": "2026-12-27T19:15:00+05:00",
+      "status": "planned"
+    }
   ]
 }
