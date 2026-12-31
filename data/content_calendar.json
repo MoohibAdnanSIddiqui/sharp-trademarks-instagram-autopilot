@@ -1418,5 +1418,25 @@
       "publish_time": "2026-12-27T19:15:00+05:00",
       "status": "planned"
     }
+  ],
+  "2026-12-31": [
+    {
+      "content_id": "20261231-0-7b9a612a",
+      "slot": 0,
+      "pillar": "uspto_process",
+      "format": "carousel",
+      "topic": "Filing before you have started selling",
+      "publish_time": "2026-12-31T06:50:00+05:00",
+      "status": "planned"
+    },
+    {
+      "content_id": "20261231-1-06c7716b",
+      "slot": 1,
+      "pillar": "naming_and_branding",
+      "format": "single_image",
+      "topic": "The spectrum from unprotectable to unmistakable names",
+      "publish_time": "2026-12-31T19:15:00+05:00",
+      "status": "planned"
+    }
   ]
 }
