@@ -1438,5 +1438,25 @@
       "publish_time": "2026-12-31T19:15:00+05:00",
       "status": "planned"
     }
+  ],
+  "2027-01-01": [
+    {
+      "content_id": "20270101-0-0fafdcb3",
+      "slot": 0,
+      "pillar": "costly_mistakes",
+      "format": "carousel",
+      "topic": "Letting an Office Action deadline pass",
+      "publish_time": "2027-01-01T06:50:00+05:00",
+      "status": "planned"
+    },
+    {
+      "content_id": "20270101-1-8bb5ec04",
+      "slot": 1,
+      "pillar": "search_and_clearance",
+      "format": "single_image",
+      "topic": "How to read a search result that is not a clean yes",
+      "publish_time": "2027-01-01T19:15:00+05:00",
+      "status": "planned"
+    }
   ]
 }
