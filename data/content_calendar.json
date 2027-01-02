@@ -1458,5 +1458,25 @@
       "publish_time": "2027-01-01T19:15:00+05:00",
       "status": "planned"
     }
+  ],
+  "2027-01-02": [
+    {
+      "content_id": "20270102-0-568145ef",
+      "slot": 0,
+      "pillar": "naming_and_branding",
+      "format": "single_image",
+      "topic": "Why an available handle is not an available name",
+      "publish_time": "2027-01-02T06:50:00+05:00",
+      "status": "planned"
+    },
+    {
+      "content_id": "20270102-1-593b46c4",
+      "slot": 1,
+      "pillar": "search_and_clearance",
+      "format": "single_image",
+      "topic": "How sound-alike names create conflicts",
+      "publish_time": "2027-01-02T19:15:00+05:00",
+      "status": "planned"
+    }
   ]
 }
